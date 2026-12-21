@@ -1,0 +1,6 @@
+{
+  "name": "RAGForge Multi-Agent Knowledge & MCP Tool Builder",
+  "description": "Platform interaktif 4 agen AI untuk merancang, mengodekan, dan menguji sistem RAG lokal beserta MCP Server siap pakai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
